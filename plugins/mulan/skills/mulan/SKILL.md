@@ -1,11 +1,11 @@
 ---
 name: mulan
-description: Usa questa skill quando l'utente vuole chiedere qualcosa a Mulan, l'agente PM di Chiara, o leggere e modificare la knowledge di Chiara, o quando la richiesta riguarda la gestione dei clienti di Chiara (Fibi, InPlace, Sessual-Mente, Bollette Republic, Isuschem, Oncology, Quojobis, Taylora...) - call di Fathom, task e Gantt su Notion, scadenze, strategy, design e marketing dei progetti. Trigger anche su "chiedi a Mulan", "senti Mulan", "cosa dice Mulan", "knowledge di Chiara". NON per campagne Meta/Google, report ads e knowledge LTV per le ads, che sono di Otto.
+description: Usa questa skill quando l'utente vuole chiedere qualcosa a Mulan, l'agente PM di Chiara, o leggere e modificare la knowledge di Chiara, o quando la richiesta riguarda la gestione dei clienti di Chiara (Fibi, InPlace, Sessual-Mente, Bollette Republic, Isuschem, Oncology, Quojobis, Taylora...) - call di Fathom, task e Gantt su Supabase nella piattaforma Mulan, scadenze, strategy, design e marketing dei progetti. Trigger anche su "chiedi a Mulan", "senti Mulan", "cosa dice Mulan", "knowledge di Chiara". Anche per leggere le campagne Meta dei clienti di Chiara nel perimetro autorizzato. Modifiche alle campagne, Google Ads e knowledge LTV per le ads restano a Otto.
 ---
 
 # Lavorare con Mulan
 
-Mulan è l'agente PM di Chiara: legge le call di Fathom, tiene task e Gantt dei clienti su Notion,
+Mulan è l'agente PM di Chiara: legge le call di Fathom, tiene task e Gantt dei clienti su Supabase nella piattaforma Mulan,
 segue le scadenze e conosce la knowledge di Chiara. Ci parli con gli strumenti `chiedi_a_mulan`,
 `risultato_mulan` e `autorizza_mulan`. La knowledge di Chiara si legge anche da sé, con i tre
 strumenti di lettura (sotto).
@@ -17,6 +17,7 @@ strumenti di lettura (sotto).
   stati delle task: se non li ha detti Mulan, non li sai.
 - **Strategy, design e marketing di un progetto**: se serve il lavoro di Mulan (preparare, aggiornare,
   riassumere), passa a lui; se serve solo leggere cosa c'è scritto, leggi la knowledge (sotto).
+- **Performance Meta dei clienti di Chiara**: chiedi a Mulan dati e confronto tra periodi, in sola lettura e solo per gli account abilitati. Al momento è abilitato Bollette Republic. Se un account non è abilitato, riferisci il limite: non usare Otto per aggirarlo. Non promettere modifiche alle campagne.
 - **Domande che non riguardano i clienti di Chiara**: rispondi tu, senza scomodare Mulan.
 
 ## La knowledge di Chiara: leggila da te
@@ -54,9 +55,8 @@ il messaggio del commit, a nome della persona.
 
 ## Otto o Mulan
 
-- **Mulan**: la gestione dei clienti di Chiara (call, task, Gantt, scadenze) e la knowledge di Chiara.
-- **Otto** (plugin `otto`): account Meta e Google Ads, report, campagne, budget e la knowledge LTV
-  per le ads. Se la richiesta è di questo tipo, non è per Mulan.
+- **Mulan**: la gestione dei clienti di Chiara (call, task, Gantt, scadenze), la loro knowledge e la lettura delle campagne Meta nel perimetro abilitato.
+- **Otto** (plugin `otto`): gestione degli account e modifiche alle campagne Meta, Google Ads, report ads e knowledge LTV. Le domande in sola lettura sulle campagne Meta dei clienti di Chiara vanno a Mulan, se abilitate.
 - Se un cliente sta in tutte e due (es. Taylora) e la richiesta non dice quale, **chiedi
   all'utente**: knowledge LTV (Otto) o di Chiara (Mulan)?
 
