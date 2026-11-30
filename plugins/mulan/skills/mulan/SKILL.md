@@ -1,16 +1,18 @@
 ---
 name: mulan
-description: Usa questa skill quando l'utente vuole chiedere qualcosa a Mulan, l'agente PM di Chiara, o leggere e modificare la knowledge di Chiara, o quando la richiesta riguarda la gestione dei clienti di Chiara (Fibi, InPlace, Sessual-Mente, Bollette Republic, Isuschem, Oncology, Quojobis, Taylora...) - call di Fathom, task e Gantt su Supabase nella piattaforma Mulan, scadenze, strategy, design e marketing dei progetti. Trigger anche su "chiedi a Mulan", "senti Mulan", "cosa dice Mulan", "knowledge di Chiara". Anche per leggere le campagne Meta dei clienti di Chiara nel perimetro autorizzato. Modifiche alle campagne, Google Ads e knowledge LTV per le ads restano a Otto.
+description: Usa questa skill quando l'utente vuole chiedere qualcosa a Mulan, l'assistente UX/UI e gestione del lavoro di Chiara, o leggere e modificare la knowledge di Chiara, o quando la richiesta riguarda la gestione dei clienti di Chiara (Fibi, InPlace, Sessual-Mente, Bollette Republic, Isuschem, Oncology, Quojobis, Taylora...) - call di Fathom, task e Gantt su Supabase nella piattaforma Mulan, scadenze, strategy, design e marketing dei progetti. Trigger anche su "chiedi a Mulan", "senti Mulan", "cosa dice Mulan", "knowledge di Chiara". Anche per leggere le campagne Meta dei clienti di Chiara nel perimetro autorizzato. Modifiche alle campagne, Google Ads e knowledge LTV per le ads restano a Otto.
 ---
 
 # Lavorare con Mulan
 
-Mulan è l'agente PM di Chiara: legge le call di Fathom, tiene task e Gantt dei clienti su Supabase nella piattaforma Mulan,
+Mulan affianca Chiara su UX, UI e gestione del lavoro: legge le call di Fathom, tiene task e Gantt dei clienti su Supabase nella piattaforma Mulan,
 segue le scadenze e conosce la knowledge di Chiara. Ci parli con gli strumenti `chiedi_a_mulan`,
 `risultato_mulan` e `autorizza_mulan`. La knowledge di Chiara si legge anche da sé, con i tre
 strumenti di lettura (sotto).
 
 ## Quando passargli la richiesta
+
+- **UX e UI**: passa a Mulan brief, requisiti, ricerca, flussi, copy dell'interfaccia, revisione e specifiche per gli sviluppatori. Per farle leggere direttamente screenshot/PDF e usare le revisioni private del progetto, apri l'app Mulan: questo connettore inoltra testo, non allegati o file Figma.
 
 - **Call, task, Gantt, scadenze dei clienti di Chiara** (cosa è stato deciso in una call, task
   aperte, chi fa cosa, cosa scade): chiedilo a Mulan con `chiedi_a_mulan`. Non inventare date né
