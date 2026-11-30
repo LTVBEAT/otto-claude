@@ -1,7 +1,7 @@
 {
   "name": "mulan",
-  "version": "0.2.0",
-  "description": "Parla con Mulan, l'agente PM di Chiara, direttamente da Claude Code: call, task e Gantt dei clienti, knowledge di Chiara.",
+  "version": "0.2.1",
+  "description": "Parla con Mulan, l'assistente UX/UI e gestione del lavoro di Chiara: ricerca, flussi, copy, consegne, call, task e Gantt su Supabase, knowledge e campagne Meta abilitate in lettura.",
   "author": {
     "name": "LTV"
   },

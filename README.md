@@ -82,9 +82,13 @@ Esempi di richieste a Otto:
 
 ## Mulan
 
-**Mulan** è l'agente PM di Chiara: call di Fathom, task e Gantt dei clienti su Notion, scadenze e
-knowledge di Chiara. È un plugin a parte, `mulan`, dallo stesso catalogo `ltvbeat`: si può avere
-insieme a Otto o da solo. Le campagne e i report ads restano a Otto.
+**Mulan** affianca Chiara su UX, UI e gestione del lavoro: ricerca, flussi, copy dell'interfaccia,
+consegne, call di Fathom, task e Gantt su Supabase e knowledge. Il plugin `mulan`, nello stesso
+catalogo `ltvbeat`, si può usare insieme a Otto o da solo. Legge le campagne Meta degli account
+abilitati; modifiche alle campagne, Google Ads e report ads restano a Otto.
+
+Per screenshot/PDF e revisioni private del progetto usa [l'app Mulan](https://mulan-ltv.vercel.app):
+il connettore di Claude Code inoltra testo e non apre direttamente i file Figma.
 
 **Installazione.** Mac, nel Terminale:
 
