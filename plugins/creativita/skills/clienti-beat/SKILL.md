@@ -221,10 +221,20 @@ Unisci le analisi in tante varianti quante richieste, senza chiedere conferma. P
 - Modello (Max, 17/11): **GPT Image 2.6 Sunburst**, `gpt_image_2_6 --quality xhigh --resolution 1k --aspect_ratio 9:16`.
   Nel 2.6 il Sunburst è il modello base, senza `--variant` (Flare è `gpt_image_2_6_flare`).
   La statica o la reference del brief va come prima `--image-references`.
+- **Modelli del cliente** (Max, 09/12): se la scheda del cliente (o il suo file sulle immagini) indica un modello per un
+  tipo di scena, per quella scena vince il suo. Si mette in `<nome>.modello` nella cartella del giro (vedi sotto).
+  Quelli provati sul B17 di Qura: `nano_banana_pro --resolution 2k` (2 crediti) per le scene con un oggetto del
+  cliente da riprodurre uguale, con l'oggetto come reference; `text2image_soul_v2` (0,12 crediti) per persone e scene
+  di vita; `seedream_5_5` (1,5 crediti) per ritoccare una scena già fatta.
+- **Ritoccare invece di rifare** (Max, 09/12): quando la persona approva una scena ma chiede un cambio (un dettaglio,
+  più spazio per il testo, un oggetto più grande, un ambiente più curato), non si rigenera da zero. Si fa una modifica
+  con `seedream_5_5`, con la scena di prima come **prima** reference (e l'oggetto del cliente come seconda, se serve).
+  Il prompt dice cosa resta identico (persone, volti, pose, luce, inquadratura) e cambia **una cosa sola**. Vale la
+  regola del sì prima di rigenerare.
 - **Le scene si lanciano con lo script** `bash "${CLAUDE_PLUGIN_ROOT}/scripts/scene.sh"`, non con comandi scritti a
   mano. In una cartella temporanea del giro, per ogni scena `<nome>.txt` con il prompt e, se servono, `<nome>.ref` con
-  le reference, un percorso per riga, prima la statica o la reference del brief. Nome della scena = nome dell'ad
-  (`c1`, `c1-2`...).
+  le reference, un percorso per riga, prima la statica o la reference del brief, e se serve `<nome>.modello` con il
+  modello e i suoi parametri su una riga. Nome della scena = nome dell'ad (`c1`, `c1-2`...).
   - `scene.sh costo <cartella>`: i crediti di tutte le scene. **Il costo si dice, non si chiede:** una riga «uso N
     crediti» e si parte. Nessun tetto di crediti (Max, 03/11).
   - `scene.sh genera <cartella> [nome...]`: lancia quelle senza PNG (o solo quelle nominate, per rifarle), al massimo 4

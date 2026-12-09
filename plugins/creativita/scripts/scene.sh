@@ -4,6 +4,9 @@
 #   scene.sh genera <cartella> [nome...] [--formato 9:16|1:1]  genera e scarica: una riga «nome<TAB>percorso»
 # Nella cartella, per ogni scena: <nome>.txt con il prompt (in inglese, comincia con «Paid social static ad») e, se
 # servono, <nome>.ref con le reference, un percorso per riga e nell'ordine (prima la statica o la reference del brief).
+# Se serve un altro modello per quella scena, <nome>.modello con una riga: il modello e i suoi parametri
+# (es. «nano_banana_pro --resolution 2k», «seedream_5_5», «text2image_soul_v2 --quality high»): lo decide la scheda
+# del cliente o la skill. Senza il file vale il modello del giro.
 # L'immagine finisce in <nome>.png. Senza nomi si generano solo le scene che non hanno ancora il PNG.
 # Modello del giro (Max, 17/11): gpt_image_2_6 (il Sunburst: Flare è gpt_image_2_6_flare), xhigh, 1k. Al massimo 4 scene insieme: il piano pro rifiuta
 # la quinta con rate_limit_reached, senza spendere, e qui si rilancia da sola. nsfw ed errori non si rilanciano.
@@ -15,7 +18,7 @@ INSIEME=4
 TENTATIVI=5
 ATTESA=${SCENE_ATTESA:-20}
 
-uso() { sed -n '2,9p' "$0" | sed 's/^# *//' >&2; exit 2; }
+uso() { sed -n '2,12p' "$0" | sed 's/^# *//' >&2; exit 2; }
 
 [ $# -ge 2 ] || uso
 comando=$1 cartella=${2%/}; shift 2
@@ -33,6 +36,13 @@ tutte=()
 for f in "$cartella"/*.txt; do [ -f "$f" ] && tutte+=("$(basename "$f" .txt)"); done
 [ ${#tutte[@]} -ge 1 ] || { echo "❌ Nessun prompt (<nome>.txt) in $cartella" >&2; exit 2; }
 
+# modello <nome>: gli argomenti del modello, dal file .modello se c'è, altrimenti quelli del giro.
+modello() {
+  local riga=""
+  [ -f "$cartella/$1.modello" ] && riga=$(grep -v '^ *$' "$cartella/$1.modello" | head -1)
+  if [ -n "$riga" ]; then printf '%s\0' $riga; else printf '%s\0' "${MODELLO[@]}"; fi
+}
+
 # riferimenti <nome>: gli argomenti --image-references dal file .ref, righe vuote saltate.
 riferimenti() {
   local riga
@@ -46,7 +56,8 @@ case "$comando" in
   costo)
     totale=0
     for n in "${tutte[@]}"; do
-      crediti=$(higgsfield generate cost "${MODELLO[@]}" --aspect_ratio "$formato" --prompt "$(cat "$cartella/$n.txt")" \
+      mod=(); while IFS= read -r -d '' a; do mod+=("$a"); done < <(modello "$n")
+      crediti=$(higgsfield generate cost "${mod[@]}" --aspect_ratio "$formato" --prompt "$(cat "$cartella/$n.txt")" \
         --json 2>&1 | jq -r '.credits // empty' 2>/dev/null)
       [ -n "$crediti" ] || { echo "❌ Stima del costo non riuscita per $n" >&2; exit 1; }
       totale=$(echo "$totale + $crediti" | bc)
@@ -64,15 +75,16 @@ case "$comando" in
 
     # una <nome>: genera, rilancia sui rifiuti per il limite, scarica; scrive l'esito in <nome>.esito.
     una() {
-      local n=$1 tentativo risposta stato url rif=()
+      local n=$1 tentativo risposta stato url rif=() mod=()
       local esito="$cartella/$n.esito"
       if [ ! -f "$cartella/$n.txt" ]; then printf '%s\tERRORE manca %s.txt\n' "$n" "$n" > "$esito"; return; fi
       if ! head -c 200 "$cartella/$n.txt" | grep -qi '^ *Paid social static ad'; then
         printf '%s\tERRORE il prompt non comincia con «Paid social static ad»\n' "$n" > "$esito"; return
       fi
       while IFS= read -r -d '' a; do rif+=("$a"); done < <(riferimenti "$n")
+      while IFS= read -r -d '' a; do mod+=("$a"); done < <(modello "$n")
       for tentativo in $(seq "$TENTATIVI"); do
-        higgsfield generate create "${MODELLO[@]}" --aspect_ratio "$formato" --prompt "$(cat "$cartella/$n.txt")" \
+        higgsfield generate create "${mod[@]}" --aspect_ratio "$formato" --prompt "$(cat "$cartella/$n.txt")" \
           ${rif[@]+"${rif[@]}"} --wait --wait-timeout 15m --json > "$cartella/$n.json" 2> "$cartella/$n.err"
         grep -qi 'rate_limit' "$cartella/$n.err" "$cartella/$n.json" || break
         sleep "$ATTESA"
