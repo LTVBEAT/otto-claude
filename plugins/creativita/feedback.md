@@ -125,6 +125,18 @@ stanno sul suo computer (`scripts/feedback.sh`). Se una riga nuova contraddice u
   e marroni sfumati, un'aria da cura. Non scene da scrivania o da ufficio piene di oggetti (pianta, tazza, penne), che
   sono lo stile di Learnn. Il concept della reference può restare: il MacBook con i post-it andava bene, l'ambiente no.
   (Max, 16/11)
+- **Qura deve sembrare un brand di valore, non un'ad piatta.** Foto da campagna di lusso (Kinfolk, Aesop, Loro Piana),
+  luce naturale, pochi elementi, massimo realismo, niente aspetto da AI. Le persone sono caucasiche. Le statiche del
+  B17 uscite «troppo piatte» erano oggetti su un fondo vuoto con il testo sopra. (Max, 09/12)
+- **Niente oggetti di scena kitsch:** pacchetto regalo, bottiglia di vino, mandarini e simili accanto al prodotto
+  fanno «cringe». Il protagonista è uno solo, per esempio la card qura appoggiata in modo naturale a un elemento
+  dell'ambiente (una colonna di marmo), non posata lì a caso. (Max, 09/12)
+- **In una campagna stagionale ogni statica porta la stagione e Qura insieme** (Natale e la card o il servizio), e
+  le statiche del lotto sono diverse tra loro per colori e impaginazione. (Max, 09/12)
+- **Sulle card e sugli oggetti di Qura niente scritte inventate:** né dediche a mano né righe piccole. Un testo
+  nuovo su un oggetto lo approvano Max e Virginia. (Max, 09/12)
+- **Spazio per il testo di lato, non solo in alto:** soggetto in basso a destra, testo in alto a sinistra, con
+  spazio per scrivere parecchio. (Max, 09/12)
 
 #### Cosa ha funzionato in Qura
 - **«Ti presentiamo il check-up completo di qura»** (B11_ 16/11, C1): lancio di prodotto preso da Superpower, telefono
