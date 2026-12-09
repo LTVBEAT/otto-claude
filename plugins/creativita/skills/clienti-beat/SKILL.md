@@ -171,6 +171,17 @@ Unisci le analisi in tante varianti quante richieste, senza chiedere conferma. P
   (nessuno spazio se non ce ne sono) e **al centro del frame**, non in alto, con il soggetto principale centrato e la
   scena che continua fino al bordo basso (Max, 19/11), e
   «no other text»: senza, il modello aggiunge poster e cartelli con scritte inventate.
+- **Persone e scene di vita reale: il massimo realismo** (Max, 09/12). Se nella scena c'è una persona, un volto, le
+  mani, un luogo, un prodotto in uso, l'immagine deve sembrare una **foto vera**, non un render né un'illustrazione.
+  Nel prompt, in inglese: «candid photograph, shot on a real camera (35mm or 50mm lens, natural depth of field),
+  real available light, natural skin with visible pores, fine lines and small asymmetries, flyaway hair, real fabric
+  creases, correct hands with five fingers, ordinary real-life setting with a little clutter». Descrivi **chi è**
+  (età, tratti, abiti di tutti i giorni) e **cosa sta facendo**, con una posa non in posa. Evita nel prompt:
+  «perfect», «flawless», «stock photo», «studio», «3D», «render», «illustration», «airbrushed», pelle liscia,
+  sorrisi da catalogo. Se la reference è già una foto, ne mantieni grana, luce e inquadratura. Resta il punto «Il
+  format non si cambia»: un pupazzo o un disegno nella reference restano tali, il realismo vale per ciò che nella
+  reference è reale. Al controllo della scena (passo 5) volto, mani, denti, occhi e ombre sono il primo punto: se
+  sembrano finti, si segnala e si propone di rigenerare.
 - **Mockup: l'immagine vera dentro il supporto, su Figma** (Max, 16/11). Vale per telefoni, computer, tablet,
   billboard, poster, copertine di libri e riviste, dove si può:
   - la scena si genera con il supporto **vuoto e frontale** (una superficie chiara uniforme: schermo, cartellone,
