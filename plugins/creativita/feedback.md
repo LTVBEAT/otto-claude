@@ -75,6 +75,12 @@ stanno sul suo computer (`scripts/feedback.sh`). Se una riga nuova contraddice u
 - **Meno elementi, ognuno con un motivo.** L'occhiello sopra il titolo («IL REGALO DI NATALE») si toglie se il titolo e
   la CTA dicono già il tema. Quando il messaggio sta tutto nel cartellone o nella nota, CTA e Trustpilot fuori non
   servono. (Max, 11/12, B18 di Qura)
+- **Il Trustpilot solo dove il brand parla in prima persona.** Si mette quando l'ad ha un blocco di risposta diretta in
+  overlay, cioè titolo e CTA del brand sopra una foto (nel B18: il nonno al parco, la neve, l'abbraccio, il manifesto
+  del runner con la firma). Non si mette quando l'ad finge un oggetto o un supporto del mondo reale (il cartellone
+  della metro, la nota del telefono, le due teche a confronto): lì un badge in sovrimpressione rompe la finzione e toglie
+  forza al visual. Al massimo una prova per ad, vicina alla CTA, mai sopra il soggetto. Nel dubbio si toglie.
+  (Max e Alin, 11/12)
 - **Allineamenti puliti.** Dentro cartelloni e teche strette i testi sono centrati, e le stelle del Trustpilot sono
   centrate sotto il suo testo. Due colonne affiancate partono alla stessa altezza: oggetto all'altezza del telefono e
   testi allineati in alto fra loro. (Max, 11/12)
@@ -90,6 +96,8 @@ stanno sul suo computer (`scripts/feedback.sh`). Se una riga nuova contraddice u
   elegante». (Max, 11/12)
 - **Profondità, non scene piatte.** Un primo piano, uno sfondo sfocato con luci, una fonte di luce. I regali su una
   parete beige erano «un po' piatti». (Max, 11/12)
+- **Chi si muove, si vede muoversi.** Una persona che corre o cammina davanti a un manifesto ha il mosso, come nelle
+  reference: si aggiunge con una modifica della stessa foto (seedream), così il supporto non si sposta. (Alin, 11/12)
 - **Il protagonista è vicino e grande.** Una persona piccola sullo sfondo non si vede: «si vede da lontano il tipo che
   corre». Quando la reference ha la persona in primo piano, la scena la tiene in primo piano. (Max, 11/12)
 - **Le persone sembrano foto vere**, non fatte dall'AI. (Max, 09/12)
@@ -166,8 +174,8 @@ stanno sul suo computer (`scripts/feedback.sh`). Se una riga nuova contraddice u
 - **Il telefono con l'app è bello e grande.** Se le schermate vere sono piene di testo (la pagina «Protocollo» era
   «terrificante»), la schermata si disegna su Figma in italiano, nello stile della campagna, con testi grandi e solo
   contenuti veri dell'offerta: 80+ parametri del sangue, 12 mesi con il medico dedicato, protocollo su misura. Su un
-  fondo rosso lo schermo va in crema, così il telefono si stacca. Dove c'è un pannello o un banner del brand, il
-  telefono può spuntare dal basso. (Max, 11/12)
+  fondo rosso lo schermo va in crema, così il telefono si stacca. Non si aggiunge in ogni pannello: nelle teche a
+  confronto del B18 era di troppo e il pannello del brand è rimasto con frase e logo qura. (Max e Alin, 11/12)
 - **La CTA del regalo si capisce subito**: pillola rossa piena, testo grande («Quest'anno, regala qura a chi ami»), e
   dettagli rossi natalizi dove la scena li permette. (Max, 10/12, B18)
 
