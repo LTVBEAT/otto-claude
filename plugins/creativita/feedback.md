@@ -67,6 +67,42 @@ stanno sul suo computer (`scripts/feedback.sh`). Se una riga nuova contraddice u
   leggibilità prima il colore del testo e la zona giusta della scena; la card solo come ripiego, una, allineata e
   curata. Ogni elemento sull'ad deve avere un motivo. (Max, 24/11)
 
+- **Le scritte piccole si devono leggere.** Occhiello e Trustpilot sono gli elementi che spariscono per primi: nel B18 di
+  Qura erano «minuscoli, illeggibili». Si guarda ogni frame a 360 px di larghezza; se il Trustpilot cade su una zona
+  scura e varia (alberi, folla), va su un fondo chiaro arrotondato, oppure si sposta. (Max, 11/12)
+- **Gli spazi di Meta si rispettano sempre, «importantissimo».** Testi, logo, CTA e prove dentro la safe zone del
+  9:16, controllata frame per frame prima della consegna. (Max, 11/12)
+- **Meno elementi, ognuno con un motivo.** L'occhiello sopra il titolo («IL REGALO DI NATALE») si toglie se il titolo e
+  la CTA dicono già il tema. Quando il messaggio sta tutto nel cartellone o nella nota, CTA e Trustpilot fuori non
+  servono. (Max, 11/12, B18 di Qura)
+- **Allineamenti puliti.** Dentro cartelloni e teche strette i testi sono centrati, e le stelle del Trustpilot sono
+  centrate sotto il suo testo. Due colonne affiancate partono alla stessa altezza: oggetto all'altezza del telefono e
+  testi allineati in alto fra loro. (Max, 11/12)
+
+- **Il quadrato non è un ritaglio del 9:16.** Nell'1:1 si rifà l'impaginazione: intestazione più compatta (CTA e
+  Trustpilot sulla stessa riga, se serve), scena spostata in modo che il soggetto resti intero. Nel B18 di Qura le due
+  persone del C8 erano tagliate e il telefono del C5 non si vedeva. Si controlla ogni 1:1 a schermo: soggetto,
+  prodotto e telefono interi, altrimenti si ridimensionano o si tolgono. (Max, 11/12)
+
+### Scene
+- **Premium ed eleganti.** Ambienti curati (travertino, gallerie con le luminarie, una metro pulita), luce bella e
+  radente, persone vestite bene. Un runner qualunque davanti a un muro scrostato è stato bocciato: «così non è molto
+  elegante». (Max, 11/12)
+- **Profondità, non scene piatte.** Un primo piano, uno sfondo sfocato con luci, una fonte di luce. I regali su una
+  parete beige erano «un po' piatti». (Max, 11/12)
+- **Il protagonista è vicino e grande.** Una persona piccola sullo sfondo non si vede: «si vede da lontano il tipo che
+  corre». Quando la reference ha la persona in primo piano, la scena la tiene in primo piano. (Max, 11/12)
+- **Le persone sembrano foto vere**, non fatte dall'AI. (Max, 09/12)
+
+### Cartelloni e supporti
+- **Frontali, dritti e credibili.** Cartelloni, manifesti e teche si generano vuoti, visti di fronte, in un ambiente
+  bello. Uno storto, in prospettiva o in un posto brutto «non sembra vero» e si rifà la scena. (Max, 11/12)
+- **Il contenuto sta dentro il supporto.** Niente che esce dai bordi: il contenuto si misura sulla parte chiara del
+  supporto. Se una persona o un albero passano davanti, i testi stanno lontani da quel punto, così restano davanti come
+  in una foto vera. (Max, 11/12)
+- **Il logo sta dove parla il brand.** Nel cartellone in alto, centrato sulla parte del cliente. Non accanto al
+  prodotto della concorrenza o del regalo di confronto. (Max, 11/12)
+
 ### Format
 - **Si capisce perché il format funziona e lo si conserva, registro visivo compreso.** Se la reference fa ridere perché
   è kitsch (il fiorellino «buongiornissimo» stile boomer che mandano le mamme), la versione resta kitsch e colorata,
@@ -125,8 +161,20 @@ stanno sul suo computer (`scripts/feedback.sh`). Se una riga nuova contraddice u
   e marroni sfumati, un'aria da cura. Non scene da scrivania o da ufficio piene di oggetti (pianta, tazza, penne), che
   sono lo stile di Learnn. Il concept della reference può restare: il MacBook con i post-it andava bene, l'ambiente no.
   (Max, 16/11)
+- **Niente filtro giallo sulle scene di Qura**: colori neutri e veri. Nel prompt «neutral true-to-life colours, no
+  yellow cast». (Max, 09/12)
+- **Il telefono con l'app è bello e grande.** Se le schermate vere sono piene di testo (la pagina «Protocollo» era
+  «terrificante»), la schermata si disegna su Figma in italiano, nello stile della campagna, con testi grandi e solo
+  contenuti veri dell'offerta: 80+ parametri del sangue, 12 mesi con il medico dedicato, protocollo su misura. Su un
+  fondo rosso lo schermo va in crema, così il telefono si stacca. Dove c'è un pannello o un banner del brand, il
+  telefono può spuntare dal basso. (Max, 11/12)
+- **La CTA del regalo si capisce subito**: pillola rossa piena, testo grande («Quest'anno, regala qura a chi ami»), e
+  dettagli rossi natalizi dove la scena li permette. (Max, 10/12, B18)
 
 #### Cosa ha funzionato in Qura
+- **B18 «Regalo» (11/12):** il nonno con il nipote al parco (C3), con i testi su crema in alto e il telefono inclinato a
+  destra, «fighissima» già al primo giro. Il cartellone della metro con regalo e telefono (C7): «è bella, non
+  rovinarla».
 - **«Ti presentiamo il check-up completo di qura»** (B11_ 16/11, C1): lancio di prodotto preso da Superpower, telefono
   su piedistallo di travertino con drappo di seta e schermata vera dell'app. «Non incredibile ma giusta, si può
   lanciare così.» (Max, 16/11)
