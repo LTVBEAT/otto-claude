@@ -86,6 +86,11 @@ stanno sul suo computer (`scripts/feedback.sh`). Se una riga nuova contraddice u
 - **Allineamenti puliti.** Dentro cartelloni e teche strette i testi sono centrati, e le stelle del Trustpilot sono
   centrate sotto il suo testo. Due colonne affiancate partono alla stessa altezza: oggetto all'altezza del telefono e
   testi allineati in alto fra loro. (Max, 11/12)
+- **Trustpilot centrato tutto insieme.** Quando il testo del Trustpilot è centrato, anche le stelle sono centrate sotto
+  di lui, in ogni formato: stelle a sinistra e testo al centro sembrano un errore. (Max, 11/12, B18 C3)
+- **Niente pillola sulla parola chiave dentro un titolo lungo.** Il titolo resta un testo unico, normale, nel colore
+  dell'ad. La pillola su una parola funziona solo su frasi brevi accanto a un numero, come nelle ad di Yara con i dati.
+  (Max, 11/12, B18 C3)
 
 - **Il quadrato non è un ritaglio del 9:16.** Nell'1:1 si rifà l'impaginazione: intestazione più compatta (CTA e
   Trustpilot sulla stessa riga, se serve), scena spostata in modo che il soggetto resti intero. Nel B18 di Qura le due
