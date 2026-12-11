@@ -61,6 +61,8 @@ stanno sul suo computer (`scripts/feedback.sh`). Se una riga nuova contraddice u
 ### Leggibilità e impaginazione
 - **Testi più grandi.** L'ad si guarda sul telefono: headline almeno 96 px nei frame da 1080, copy almeno 52 px, CTA
   almeno 44 px, prove e disclaimer almeno 32 px. Se un testo non entra, si accorcia il testo, non il corpo. (Max, 24/11)
+  Ribadito l'11/12 («piccolo testo», Alin su B18 e B19): il minimo vale anche per payoff, fonte e occhielli; nelle ad
+  con un dato il numero sta intorno ai 200 px, la frase sopra i 50 e la CTA sui 40, come nelle statiche di Yara.
 - **Il contrasto si controlla sempre.** Ogni testo si legge a colpo d'occhio sulla scena che ha dietro: almeno 4,5:1,
   misurato sui pixel, non a occhio. (Max, 24/11)
 - **Niente fasce nere a caso.** Fasce, barre e riquadri dietro i testi messi lì per far leggere sembrano errori. Per la
@@ -101,6 +103,9 @@ stanno sul suo computer (`scripts/feedback.sh`). Se una riga nuova contraddice u
 - **Il protagonista è vicino e grande.** Una persona piccola sullo sfondo non si vede: «si vede da lontano il tipo che
   corre». Quando la reference ha la persona in primo piano, la scena la tiene in primo piano. (Max, 11/12)
 - **Le persone sembrano foto vere**, non fatte dall'AI. (Max, 09/12)
+- **Lo sfondo racconta la frase.** Se il testo parla di forza a 70 anni, dietro c'è una palestra con un manubrio a
+  terra, non una stoffa a tinta unita. Un fondo neutro va bene solo quando la frase non chiede una scena. (Alin, 11/12,
+  B18 C6)
 
 ### Cartelloni e supporti
 - **Frontali, dritti e credibili.** Cartelloni, manifesti e teche si generano vuoti, visti di fronte, in un ambiente
@@ -110,6 +115,11 @@ stanno sul suo computer (`scripts/feedback.sh`). Se una riga nuova contraddice u
   in una foto vera. (Max, 11/12)
 - **Il logo sta dove parla il brand.** Nel cartellone in alto, centrato sulla parte del cliente. Non accanto al
   prodotto della concorrenza o del regalo di confronto. (Max, 11/12)
+- **L'oggetto sta accanto alla scritta, non sotto.** Nel cartellone l'oggetto non copre il testo: si sposta di lato
+  finché la frase si legge intera. Le varianti dello stesso cartellone cambiano l'ambiente intorno (muro, alberi,
+  persone) e tengono uguale il cartellone. (Alin, 11/12, B18 C7)
+- **I pannelli sono larghi abbastanza per testi grandi.** Se la scritta nel pannello è piccola, si allarga il pannello,
+  non si rimpicciolisce il testo; la scritta del brand è la più forte. (Alin, 11/12, B18 C5)
 
 ### Format
 - **Si capisce perché il format funziona e lo si conserva, registro visivo compreso.** Se la reference fa ridere perché
@@ -171,15 +181,27 @@ stanno sul suo computer (`scripts/feedback.sh`). Se una riga nuova contraddice u
   (Max, 16/11)
 - **Niente filtro giallo sulle scene di Qura**: colori neutri e veri. Nel prompt «neutral true-to-life colours, no
   yellow cast». (Max, 09/12)
-- **Il telefono con l'app è bello e grande.** Se le schermate vere sono piene di testo (la pagina «Protocollo» era
-  «terrificante»), la schermata si disegna su Figma in italiano, nello stile della campagna, con testi grandi e solo
-  contenuti veri dell'offerta: 80+ parametri del sangue, 12 mesi con il medico dedicato, protocollo su misura. Su un
-  fondo rosso lo schermo va in crema, così il telefono si stacca. Non si aggiunge in ogni pannello: nelle teche a
-  confronto del B18 era di troppo e il pannello del brand è rimasto con frase e logo qura. (Max e Alin, 11/12)
+- **Il telefono con l'app è bello e grande, con una schermata vera.** Le schermate vere, i mockup e gli elementi
+  grafici dell'app stanno nel file Figma di Qura, pagina «Foto e immagini», sezione «Asset app qura (da Figma yara,
+  11/12/2026)»: Protocollo, Metabolismo, DHEAS con il grafico, home con età biologica e griglia dei parametri,
+  «Ottimizza la Vitamina D», telefono in mano, card Vitamina D con la griglia fuori range e lo storico, grafico a barre,
+  notifiche iOS. Si parte da lì. Solo se nessuna va bene o è troppo piena di testo (la pagina «Protocollo» era
+  «terrificante») la schermata si disegna su Figma, in italiano e solo con contenuti veri dell'offerta. Valori e numeri
+  sulla schermata non si inventano. Non si aggiunge il telefono in ogni pannello: nelle teche a confronto del B18 era
+  di troppo. (Max e Alin, 11/12)
+- **Lo stile di Qura si prende dal Figma di Yara**, pagina «Figma yara» del file Qura (Brief #10 escluso: è Remy).
+  Ispirazione al 60-65%, mai una copia. Cosa prendere: foto vere a tutto schermo, calde, spesso mosse o in controluce
+  (tramonto, sport, viaggio); se non c'è foto, sfumature arancio, viola o marrone; titolo bianco grande in Plus
+  Jakarta Sans, logo piccolo centrato in alto, CTA a pillola crema con testo marrone, una parola chiave in una pillola
+  chiara, il testo lungo in una card scura sfocata; oggetti veri come supporto (foglietto sul frigo, scontrino, poster
+  con QR, telefono in mano). Yara non usa serif: il serif sui numeri si mette solo quando lo chiede il brief, come nel
+  B19. (Max e Alin, 11/12)
 - **La CTA del regalo si capisce subito**: pillola rossa piena, testo grande («Quest'anno, regala qura a chi ami»), e
   dettagli rossi natalizi dove la scena li permette. (Max, 10/12, B18)
 
 #### Cosa ha funzionato in Qura
+- **B19 «Dati dei membri» (11/12):** le scene calde e reali (ragazzo al sole, donna nel prato, seta drappeggiata) e
+  le impaginazioni di C2, C3 e C5: numero grande, frase sotto, card o cerchio di vetro. «Carine.»
 - **B18 «Regalo» (11/12):** il nonno con il nipote al parco (C3), con i testi su crema in alto e il telefono inclinato a
   destra, «fighissima» già al primo giro. Il cartellone della metro con regalo e telefono (C7): «è bella, non
   rovinarla».
