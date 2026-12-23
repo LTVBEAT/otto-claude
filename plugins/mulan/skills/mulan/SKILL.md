@@ -1,6 +1,6 @@
 ---
 name: mulan
-description: Usa questa skill quando l'utente vuole chiedere qualcosa a Mulan, l'assistente UX/UI e gestione del lavoro di Chiara, o leggere e modificare la knowledge di Chiara, o quando la richiesta riguarda la gestione dei clienti di Chiara (Fibi, InPlace, Sessual-Mente, Bollette Republic, Isuschem, Oncology, Quojobis, Taylora...) - call di Fathom, task e Gantt su Supabase nella piattaforma Mulan, scadenze, strategy, design e marketing dei progetti. Trigger anche su "chiedi a Mulan", "senti Mulan", "cosa dice Mulan", "knowledge di Chiara". Anche per leggere le campagne Meta dei clienti di Chiara nel perimetro autorizzato. Modifiche alle campagne, Google Ads e knowledge LTV per le ads restano a Otto.
+description: Usa questa skill quando l'utente vuole chiedere qualcosa a Mulan, l'assistente UX/UI e gestione del lavoro di Chiara, o leggere e modificare la knowledge di Chiara, o quando la richiesta riguarda la gestione dei clienti di Chiara (Fibi, InPlace, Sessual-Mente, Bollette Republic, Isuschem, Oncology, Quojobis, Taylora...) - call di Fathom, task e Gantt su Supabase nella piattaforma Mulan, scadenze, strategy, design e marketing dei progetti. Trigger anche su "chiedi a Mulan", "senti Mulan", "cosa dice Mulan", "knowledge di Chiara". Anche per leggere le campagne Meta dei clienti di Chiara nel perimetro autorizzato. Modifiche alle campagne, Google Ads e knowledge LTV per le ads restano a Otto. NON per darle un file o una nozione da tenere nella wiki - quella è la skill dai-a-mulan.
 ---
 
 # Lavorare con Mulan
@@ -12,7 +12,7 @@ strumenti di lettura (sotto).
 
 ## Quando passargli la richiesta
 
-- **UX e UI**: passa a Mulan brief, requisiti, ricerca, flussi, copy dell'interfaccia, revisione e specifiche per gli sviluppatori. Per farle leggere direttamente screenshot/PDF e usare le revisioni private del progetto, apri l'app Mulan: questo connettore inoltra testo, non allegati o file Figma.
+- **UX e UI**: passa a Mulan brief, requisiti, ricerca, flussi, copy dell'interfaccia, revisione e specifiche per gli sviluppatori. Per farle leggere direttamente screenshot/PDF e usare le revisioni private del progetto, apri l'app Mulan: da qui Mulan legge testo, non immagini o file Figma.
 
 - **Call, task, Gantt, scadenze dei clienti di Chiara** (cosa è stato deciso in una call, task
   aperte, chi fa cosa, cosa scade): chiedilo a Mulan con `chiedi_a_mulan`. Non inventare date né
@@ -20,6 +20,8 @@ strumenti di lettura (sotto).
 - **Strategy, design e marketing di un progetto**: se serve il lavoro di Mulan (preparare, aggiornare,
   riassumere), passa a lui; se serve solo leggere cosa c'è scritto, leggi la knowledge (sotto).
 - **Performance Meta dei clienti di Chiara**: chiedi a Mulan dati e confronto tra periodi, in sola lettura e solo per gli account abilitati. Al momento è abilitato Bollette Republic. Se un account non è abilitato, riferisci il limite: non usare Otto per aggirarlo. Non promettere modifiche alle campagne.
+- **Darle un file, una nozione o una decisione da ricordare**: segui la skill `dai-a-mulan`, che li mette
+  nella wiki al posto giusto.
 - **Domande che non riguardano i clienti di Chiara**: rispondi tu, senza scomodare Mulan.
 
 ## La knowledge di Chiara: leggila da te
@@ -44,7 +46,9 @@ il messaggio del commit, a nome della persona.
   - i sei file di Fibi: `clienti/fibi/memory.md`, `clienti/fibi/scheda.md`, `clienti/fibi/index.md`,
     `clienti/fibi/02-strategy/strategy.md`, `clienti/fibi/03-design/design.md`,
     `clienti/fibi/04-marketing/marketing.md`;
-  - **file nuovi** in `clienti/<cliente>/06-call/` (i file che ci sono già non si toccano).
+  - **file nuovi** in `01-documenti-iniziali/`, `02-strategy/`, `03-design/`, `04-marketing/` e
+    `06-call/` di ogni cliente (i file che ci sono già non si toccano).
+- Una voce nuova in `memory.md` va subito sotto `## Log attività`, mai in fondo: lì scrive Mulan.
 - **Fuori da lì non si scrive.** Se l'utente vuole cambiare altro, chiedi a Mulan con
   `chiedi_a_mulan` oppure a Chiara: non cercare giri per arrivarci.
 - Il `motivo` è una riga sola, al massimo 200 caratteri.
@@ -73,7 +77,8 @@ scriverti «aggiorna il plugin mulan».
 ## Come scrivergli
 
 - Scrivi in italiano, con il cliente e il periodo espliciti («Fibi, task aperte»).
-- Mulan **non vede i file dell'utente**: un testo breve copialo nel messaggio.
+- Mulan **non vede i file dell'utente**: un testo breve copialo nel messaggio, un file dallo con la skill
+  `dai-a-mulan`.
 - La conversazione continua da sola. Usa `nuova_conversazione: true` solo se l'utente cambia
   argomento da capo.
 

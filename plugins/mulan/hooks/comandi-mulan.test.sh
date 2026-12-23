@@ -16,6 +16,8 @@ prova "/mulan doctor" "stato_mulan"
 prova "/mulan:mulan doctor" "stato_mulan"
 prova "/mulan help" "chiedi a Mulan"
 prova "/mulan help" "Claude scrive subito"
+prova "/mulan help" "Dai questo file a Mulan"
+prova "/mulan help" "dati personali"
 printf '{"session_id":"s1","prompt":"/mulan help"}' | CLAUDE_PLUGIN_DATA="$(mktemp -d)" bash "$QUI/comandi-mulan.sh" \
   | grep -qi "finestra" && { echo "FAIL «/mulan help»: parla ancora della finestra"; ERRORI=1; }
 prova "/mulan on" ""

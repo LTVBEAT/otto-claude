@@ -88,7 +88,7 @@ catalogo `ltvbeat`, si può usare insieme a Otto o da solo. Legge le campagne Me
 abilitati; modifiche alle campagne, Google Ads e report ads restano a Otto.
 
 Per screenshot/PDF e revisioni private del progetto usa [l'app Mulan](https://mulan-ltv.vercel.app):
-il connettore di Claude Code inoltra testo e non apre direttamente i file Figma.
+da Claude Code Mulan legge testo e non apre direttamente i file Figma.
 
 **Installazione.** Mac, nel Terminale:
 
@@ -110,6 +110,9 @@ Esempi:
 - «Chiedi a Mulan le task aperte di Fibi»
 - «Cosa dice la knowledge di Chiara su InPlace?» (Claude la legge da solo)
 - «Aggiungi alla memory di Fibi questa decisione» (Claude la scrive subito, a nome tuo)
+- «Dai questo file a Mulan» (PDF, Word, Excel, PowerPoint, HTML, testo o immagini, fino a 25 MB: Claude
+  lo mette nella wiki, nella cartella del cliente, con accanto il testo che Mulan legge)
+- «Fai sapere a Mulan che il lancio di Fibi slitta a settembre»
 
 Qualcosa non va? Scrivi `/mulan doctor`; `/mulan help` ricorda i comandi.
 
